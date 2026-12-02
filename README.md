@@ -84,10 +84,13 @@ the pipeline.
 Other commands:
 
 ```bash
-pnpm build          # production build
+pnpm build          # production build (pnpm start serves it)
 pnpm test           # tests (vitest)
 pnpm lint           # eslint
+pnpm check:paths    # path comment at the top of every source file (check:paths:fix corrects it)
 ```
+
+[Fallow](https://github.com/fallow-rs/fallow) checks the code: `pnpm fallow:dead-code`, `fallow:dupes` (`fallow:dupes:report` for a readable summary), `fallow:health`, `fallow:security` and `fallow:audit`.
 
 ## Data
 
